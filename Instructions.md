@@ -6,7 +6,7 @@ Chating in exams is forbidden and may lead to severe consequencies, you are resp
 * When you hit patch on the patcher, it creates a backup copy of the original SEB files (if told to) and overwrites then the original files with patched ones
 * This project is legal as it follows the MPL 2.0 license which is the license SEB is released with
 
-## Patcher UI
+### Patcher UI
 ![Patcher UI](https://github.com/user-attachments/assets/10128269-b081-4e80-a9f7-f65c9febccb7)
 
 The UI is very simple and easy to understand:
@@ -14,7 +14,7 @@ The UI is very simple and easy to understand:
 * The backup checkbox allows to backup original files before overwriting them with patched versions
 * The Patch buttons starts the Patch process
 
-## Patched SEB UI
+### Patched SEB UI
 ![Patched SEB UI](https://github.com/user-attachments/assets/3ba3c8e2-15bf-4ac2-9f9e-63e015e1076d)
 
 The UI is almost the same as the original SEB but with:
