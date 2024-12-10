@@ -3,7 +3,7 @@ This is a Patch to remove ALL the restrictions of Safe Exam Browser. It ships wi
 
 ## Getting started
 * First, installing Safe Exam Browser is required. Go to the [SEB Official Website](https://safeexambrowser.org) and download it. The release must match the supported release mentioned in the repository README.md.
-* Download the [latest release](https://github.com/usefulstuffs/SEBPatch) and open it up
+* Download the [latest release](https://github.com/usefulstuffs/SEBPatch/releases/latest) and open it up
 
 ## Patcher UI
 ![Patcher UI](https://github.com/user-attachments/assets/10128269-b081-4e80-a9f7-f65c9febccb7)
