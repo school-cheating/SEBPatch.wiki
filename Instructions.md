@@ -1,5 +1,7 @@
 ## Understanding the SEB Patch
 This is a Patch to remove ALL the restrictions of Safe Exam Browser. It ships with Kiosk Mode completely off as well as almost no restrictions.
+To apply this patch you need administrator privileges in the target machine. Note that this patch is done for demo purpouses only.
+Chating in exams is forbidden and may lead to severe consequencies, you are responsible for what you do.
 
 ## Getting started
 * First, installing Safe Exam Browser is required. Go to the [SEB Official Website](https://safeexambrowser.org) and download it. The release must match the supported release mentioned in the repository README.md.
