@@ -18,6 +18,7 @@ The UI is very simple and easy to understand:
 ![Patched SEB UI](https://github.com/user-attachments/assets/3ba3c8e2-15bf-4ac2-9f9e-63e015e1076d)
 
 The UI is almost the same as the original SEB but with:
+* Obviously no virtual desktop and no Kiosk mode
 * The home button
 * Back and foward buttons
 * Reload button
