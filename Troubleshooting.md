@@ -1,0 +1,8 @@
+## The patcher says my SEB version is not supported.
+Check if your SEB version matches the supported version in the repository README.md and try again
+
+## The patcher says I don't have Safe Exam Browser installed
+Just install Safe Exam Browser
+
+## The patcher is showing some strange errors.
+If you meet the requirements for SEB and the patched SEB, make an issue here on GitHub and I'll be happy to help
