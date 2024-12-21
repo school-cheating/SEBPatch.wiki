@@ -6,3 +6,6 @@ Just install Safe Exam Browser
 
 ## The patcher is showing some strange errors.
 If you meet the requirements for SEB and the patched SEB, make an issue here on GitHub and I'll be happy to help
+
+## Safe Exam Browser makes the computer freeze for a while while it's closing
+Yes, I know that, it's a known issue. Will be fixed as soon as I find a solution to that.
