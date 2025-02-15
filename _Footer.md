@@ -1,1 +1,1 @@
-Copyright (C) 2024 Useful Stuffs. All rights reserved.
+Copyright (C) 2025 Useful Stuffs. All rights reserved.
