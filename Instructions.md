@@ -47,3 +47,10 @@ NOTE: This is only available if the backup option has been selected in the previ
 1. Delete the patched SEB files (you can find which ones in the source code)
 2. Remove the .backup extension from every file
 3. Done 
+
+## Updating the SEB Patch
+1. Close Safe Exam Browser
+2. Open the patch-seb.exe file
+3. Uncheck Backup
+4. Click Patch
+5. Done
