@@ -11,4 +11,4 @@ If you meet the requirements for SEB and the patched SEB, make an issue here on 
 Yes, I know that, it's a known issue. Will be fixed as soon as I find a solution to that.
 
 ## Can you make a patch for the version...?
-NO
+[NO](https://github.com/school-cheating/SEBPatch/issues/4#issuecomment-2681494202)
