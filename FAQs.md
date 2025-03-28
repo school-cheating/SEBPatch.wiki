@@ -10,5 +10,5 @@ If you meet the requirements for SEB and the patched SEB, make an issue here on 
 ## Safe Exam Browser makes the computer freeze for a while while it's closing
 Yes, I know that, it's a known issue. Will be fixed as soon as I find a solution to that.
 
-## Can you make a patch for the version...?
+## Can you make a patch for the version.../with...?
 [NO](https://github.com/school-cheating/SEBPatch/issues/4#issuecomment-2681494202)
