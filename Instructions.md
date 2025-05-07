@@ -22,7 +22,7 @@ The UI is almost the same as the original SEB but with:
 * The home button
 * Back and foward buttons
 * Reload button
-* Address bar
+* ~~Address bar~~ Removed on latest updates as a popular request
 * Zoom function
 * Find feature
 * DevTools
