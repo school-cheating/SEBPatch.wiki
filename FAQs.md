@@ -14,4 +14,4 @@ Yes, I know that, it's a known issue. Will be fixed as soon as I find a solution
 To fix this weird safe exam browser issue, restart explorer.exe from task manager
 
 ## Can you make a patch for the version.../with...?
-[NO](https://github.com/school-cheating/SEBPatch/issues/4#issuecomment-2681494202)
+No, I'm not making custom patch versions.
