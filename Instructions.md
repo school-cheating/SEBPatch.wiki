@@ -31,14 +31,14 @@ The UI is almost the same as the original SEB but with:
 
 ## Getting started
 * First, installing Safe Exam Browser is required. Go to the [SEB Official Website](https://safeexambrowser.org) and download it. The release must match the supported release mentioned in the repository README.md.
-* Download the [latest release](https://github.com/usefulstuffs/SEBPatch/releases/latest) and open it up
+* Download the [latest release](https://github.com/usefulstuffs/SEBPatch/releases/latest) (click on patch-seb.exe in that screen).
 
 ## Patching SEB
 1. Close Safe Exam Browser
 2. Run the patch
 3. Uncheck Backup if you don't need it
 4. Click patch
-5. Review the logs if there's something wrong (in that textbox mentioned before)
+5. Review the logs if there's something wrong (in that textbox mentioned before, there are now INFO, WARNING and ERROR for more detailed infos)
 6. Close the patch if you are satisfied and run Safe Exam Browser
 
 ## Restoring SEB
